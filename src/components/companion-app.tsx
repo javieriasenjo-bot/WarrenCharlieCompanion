@@ -69,7 +69,7 @@ export function CompanionApp() {
     setAsked(q);
     setWaiting(WAITING[Math.floor(Math.random() * WAITING.length)]);
     try {
-      const found = await searchTalks({ data: { query: q, limit: 6 } });
+      const found = await searchTalks({ data: { query: q, limit: 8 } });
       if (!found.ok) {
         setError(found.error);
         return;

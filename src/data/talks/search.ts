@@ -58,7 +58,7 @@ function shelf(): Shelf {
 }
 
 function windowAt(text: string, start: number): string {
-  const len = 900;
+  const len = 1200;
   let a = Math.max(0, start);
   let b = Math.min(text.length, a + len);
   if (a > 0) {

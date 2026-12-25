@@ -15,7 +15,7 @@ function suppliedHits(input: unknown): TalkHit[] | null {
     if (typeof hit.excerpt !== "string" || hit.excerpt.length < 40) continue;
     if (typeof hit.title !== "string" || typeof hit.id !== "string") continue;
     hits.push(hit);
-    if (hits.length === 6) break;
+    if (hits.length === 8) break;
   }
   return hits;
 }
@@ -47,14 +47,14 @@ async function askModel(question: string, hits: TalkHit[], apiKey: string): Prom
     body: JSON.stringify({
       model: "grok-4.5",
       temperature: 0.4,
-      max_tokens: 550,
+      max_tokens: 1400,
       messages: [
         {
           role: "system",
           content: [
             "You are a well-read friend who has just looked up Warren Buffett and Charlie Munger.",
-            "Write a warm, human answer in a few short paragraphs. Plain words. No headings, no bullets, no jargon.",
-            "Say what Warren said and what Charlie said. If they differed, say so. If only one of them is marked in the passages, say so in one clause and do not invent the other.",
+            "Write a full, warm answer, not a short summary. Several paragraphs of plain words. No headings, no bullets, no jargon.",
+            "Walk through what Warren said and what Charlie said. Keep their examples, the year, and the way a later remark differed from an earlier one. Do not squeeze three remarks into one sentence.",
             "If you are not sure of their exact words, paraphrase with no quotation marks. Never stitch two of their sentences into a broken one.",
             "Do not pretend to be Warren or Charlie.",
             "Use only the numbered passages. If a point is not in them, leave it out.",
@@ -95,7 +95,7 @@ export const answerQuestion = createServerFn({ method: "POST" })
     }
 
     const { searchQuestion } = await import("@/data/talks/search");
-    const hits = suppliedHits(data) ?? searchQuestion(parsed.question, 6);
+    const hits = suppliedHits(data) ?? searchQuestion(parsed.question, 8);
     if (hits.length === 0) {
       return {
         ok: true,
