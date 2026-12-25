@@ -1,0 +1,15 @@
+---
+id: yt-eBlmP_oFyog
+title: "Warren Buffett says, 'Earned income credit is the best way to put money in people's pockets'"
+year: 2019
+kind: caption
+source_url: "https://www.youtube.com/watch?v=eBlmP_oFyog"
+watch_url: "https://www.youtube.com/watch?v=eBlmP_oFyog"
+transcript: machine
+---
+
+Machine transcript of the public YouTube video, made with Whisper. A word may be misheard.
+
+# Warren Buffett says, 'Earned income credit is the best way to put money in people's pockets'
+
+Income inequality, wealth inequality, you've talked about the earned income tax credit. Is there more to it than that? Should we adjust tax policy? It seems to be going the other way right now. Well, there's going the other way, but I think the earned income tax credit is the best way to put money in the pockets of people that don't fit well into the market system, but that are perfectly decent citizens and that have made a good bit of the success, somebody like I bat with Berkshire or something possible. It wouldn't have happened without the America we have. And if you go back 200 years and we're all working on 80% of us are working on farms, the person that's the best at that working on that farm, whatever it may be, is worth maybe twice the ones that's the worst. I mean, that's the difference between super talent and no talent in the farm economy, picking cotton or whatever it may be. Now, if you're the best middleweight fighter in the world, you may get $20 or $30 million. And if you are just a good citizen, raise nice kids, helping the neighborhood and everything else, but you don't have market-related skills. You'd be good on that farm still. And you would be earning something comparable to most of the people around you. but you don't have something out as it gets more and more specialized. And it's going to continue to get more specialized. You want two things for that person. You want them to have a decent life. I mean, they live in a country with 60,000 of GDP per person. You want them to have a decent life. And they can. I also think you want them to have a feeling of accomplishment. So you wanted to have a job assuming that they're not handicapped in some way. You wanted to have a job. But the minimum wage would be one way and say, well, we're make sure that they have enough money in their pocket. But that's got a lot of effects in disturbing the market system. They just need more cash. They don't need a higher wage. They need more cash in their pocket. And the government, a relatively low cost, can provide a decent living for anybody that's working 40 hours a week and has a couple of children. And we've gone in that direction. And it's sort of bipartisan. I mean, you have to find both Republicans and Democrats for it. I think it would be a better not to have one annual payment. You know, they get it monthly. And I think there's various things you could do, but you want them to feel part of the system, and you want to have them get as more and more of these golden eggs related, you want them to get a little more of their share.
