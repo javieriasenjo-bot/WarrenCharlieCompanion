@@ -1,0 +1,12 @@
+node_modules
+.vercel
+.nitro
+.tanstack
+.grok
+screenshots
+artifacts
+attachments
+.project_id
+*.log
+dist
+.output
