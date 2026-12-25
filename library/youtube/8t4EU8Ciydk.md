@@ -1,0 +1,15 @@
+---
+id: yt-8t4EU8Ciydk
+title: "Portfolio manager on Warren Buffett"
+year: 2019
+kind: caption
+source_url: "https://www.youtube.com/watch?v=8t4EU8Ciydk"
+watch_url: "https://www.youtube.com/watch?v=8t4EU8Ciydk"
+transcript: machine
+---
+
+Machine transcript of the public YouTube video, made with Whisper. A word may be misheard.
+
+# Portfolio manager on Warren Buffett
+
+We take the position that there's always opportunities in the market. He's obviously doing the different level in terms of his market value and what he needs to be to be successful. The bigger you are, the harder it is to find those opportunities. So I get that. We're not at those levels. But I think we do find opportunities. And I would look at a number of areas that have been beaten down that haven't kept up with the marketplace. Give us one very example. Energy commodity space. Definitely that area. Freeport MacRan, for example. Copper prices are increasing. Economic growth if it picks up. if the dollar weekends, there's a lot of operating leverage there and potential for dividend increases. So for long-term patient investor, absolutely an opportunity. Right. Right. You know, Mr. Buffett may have been referring also to his inability to find large targets. I mean, those kinds of targets are harder to come by at a decent price. Would you agree with him? Would you say, hey, Mr. Buffett, why don't you look over here for some of those opportunities? I'm generally, I do agree with him. I mean, he did point out that prices are sky high for the kinds of companies he's looking for. looking for very large companies. He's looking to invest a tremendous amount of money into one company. And I would agree that most of the larger cap stocks are probably a little bit pricey. But I think there are opportunities out there. I would agree with Michael on that. I think in the smaller cap or mid cap area, there are in the value sector, there are stocks that are undervalued. But I also think there are some larger cap stocks that are undervalued. One that I really like is one that Buffett recently dumped. that's IBM. I think IBM is selling for a very nice price. Behind you, yeah, as they say about these stocks, you know, they're unloved. Not a lot of people pounding the table on that one. So maybe you can elaborate a little bit. I'm also curious what are some of the smaller mid-cap size ones you like? Well, IBM of course is going through a turnaround and it's taken quite a bit of time but they're finally starting to grow revenues again. They pay an excellent dividend. They have enough cash flow to sustain that dividend. And if you are a very long-term investor like Buffett, I think that's a good stock to be in. So it kind of surprises me that he recently dumped it. But as far as smaller companies go, one that I really like is a company called ADINT, ticker symbol ADNT, they make seating systems for passenger cars. That stock has been absolutely killed. Of course, it's done extremely well year to date. It's bounced back quite a bit, but I still think it's very undervalue.

@@ -1,0 +1,15 @@
+---
+id: yt-BXoZ28KAxB8
+title: "Warren Buffett’s biggest holdings: Breaking down Berkshire's success"
+year: 2023
+kind: caption
+source_url: "https://www.youtube.com/watch?v=BXoZ28KAxB8"
+watch_url: "https://www.youtube.com/watch?v=BXoZ28KAxB8"
+transcript: machine
+---
+
+Machine transcript of the public YouTube video, made with Whisper. A word may be misheard.
+
+# Warren Buffett’s biggest holdings: Breaking down Berkshire's success
+
+We are three days away from the Berkshire annual shareholder meeting. Let's take a step back to understand what's behind the Oracle of Omaha's success. Here's Yoth and finances at Josh Schaefer. Yes, a Warren Buffett bought Berkshire halfway in 1965 and it's skyrocketed since. Berkshire has done so well. It's even outperformed the S&P 500. The compound annual gain of Berkshire shares is 19.8% since he bought the company. compared to the S&P, it's just 9.9%. So let's take a closer look at the stocks behind Berkshire Hathaway's wild success. Apple is by far Berkshire's largest holding with almost 40% of its total portfolio. Buffett has cited faith in the tech giant's dominance in the market, noting the unmatched popularity of course the iPhone. Bank of America has Berkshire's second largest holding with 11% of the company's portfolio. Buffett's boasted about CEO Brian Mornahein's management style and his ability to clean things up after the great financial crisis. Chevron takes up almost 10% and is one of the newer additions to the Berkshire portfolio. Buffett first snag shares of the Energy Company in 2020 and has been bullish on the space sense as he's been buying up large chunks of fellow energy giant Oxygen Elpacholium over that same time period. Then there's the Oracle's longtime favorite, Coca-Cola, with 8.51% of the Berkshire portfolio. Buffett is such a fan of the brand. He's rumored to drink five cans of Coke per day. And finally, there's American Express. Representing roughly seven and a half percent of the company's portfolio, Buffett explains that holding American Express, he holds American Express simply because you can't create another American Express. So when it comes to banks, does Buffett have any other favorites, Josh, besides the bank of America? So he holds Bank of America of course, But there were some other favorite Buffett investments and ones that he's looked at in the past. You remember he helped out Solomon Brothers back in the 1990s. He injected 5 billion in Goldman Sachs during the toll-mo of 2008. But he's since gotten out of those bets. He no longer holds Goldman Sachs. And we heard him talk recently about the current financial crisis or banking crisis that we've been talking about over March. But he hasn't to our knowledge gotten involved yet. They're either guys. will be excited of course to hear what he says about banks in the health of the financial system come Saturday. Yeah, that should be really interesting. I mean, a lot of it should be interesting, but that in particular, we're going to be paying attention to you. Thanks, Josh. Appreciate it.
