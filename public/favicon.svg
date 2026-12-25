@@ -1,70 +1,58 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
   <rect width="64" height="64" fill="#F3EFE6"/>
-  <circle cx="32" cy="31" r="30" fill="#1E3330"/>
+  <circle cx="32" cy="32" r="30" fill="#1E3330"/>
   <clipPath id="plate">
-    <circle cx="32" cy="31" r="30"/>
+    <circle cx="32" cy="32" r="30"/>
   </clipPath>
   <g clip-path="url(#plate)">
     <g stroke="#F3EFE6" stroke-width="0.4" opacity="0.14">
-      <path d="M2 6h60M2 10h60M2 14h60M2 18h60M2 22h60M2 26h60M2 30h60M2 34h60M2 38h60M2 42h60M2 46h60M2 50h60M2 54h60M2 58h60"/>
+      <path d="M2 8h60M2 12h60M2 16h60M2 20h60M2 24h60M2 28h60M2 32h60M2 36h60M2 40h60M2 44h60M2 48h60M2 52h60M2 56h60"/>
     </g>
-    <!-- ears -->
-    <ellipse cx="13.2" cy="33.5" rx="3.4" ry="5" fill="#F3EFE6"/>
-    <ellipse cx="50.8" cy="33.5" rx="3.4" ry="5" fill="#F3EFE6"/>
-    <path d="M13 30.6c-.8 1.4-.7 3.2.15 4.6" stroke="#6B645B" stroke-width="0.7" stroke-linecap="round"/>
-    <path d="M51 30.6c.8 1.4.7 3.2-.15 4.6" stroke="#6B645B" stroke-width="0.7" stroke-linecap="round"/>
-    <!-- neck -->
-    <path fill="#F3EFE6" d="M26.2 44h11.6l1.4 8.5H24.8L26.2 44Z"/>
-    <!-- face: high forehead, soft jaw -->
-    <path fill="#F3EFE6" d="M32 16.2c9.4.2 15 7.6 14.6 16.2-.2 6.6-3.2 12-7.6 14.4-2.2 1.2-4.6 1.5-7 1.5s-4.8-.3-7-1.5c-4.4-2.4-7.4-7.8-7.6-14.4-.4-8.6 5.2-16 14.6-16.2Z"/>
-    <!-- shadow burin, left cheek and under the jaw only -->
-    <g stroke="#6B645B" stroke-width="0.55" stroke-linecap="round" opacity="0.62">
-      <path d="M20.4 34c1.8 2.4 2.4 4.8 2.1 7.4"/>
-      <path d="M21.6 32.2c2.2 2.8 2.8 5.6 2.2 8.4"/>
-      <path d="M23.2 31c2.4 3 3.2 6 2.4 9.2"/>
-      <path d="M24.6 43.6c2.2 1.6 4.6 2.4 7.6 2.4"/>
+    <ellipse cx="12.6" cy="34" rx="3.2" ry="4.6" fill="#F3EFE6"/>
+    <ellipse cx="51.4" cy="34" rx="3.2" ry="4.6" fill="#F3EFE6"/>
+    <path d="M12.5 31.2c-.7 1.3-.6 3 .15 4.3" stroke="#6B645B" stroke-width="0.65" stroke-linecap="round"/>
+    <path d="M51.5 31.2c.7 1.3.6 3-.15 4.3" stroke="#6B645B" stroke-width="0.65" stroke-linecap="round"/>
+    <path fill="#F3EFE6" d="M26.4 44.2h11.2l1.3 8.2H25.1l1.3-8.2Z"/>
+    <!-- softer, narrower face under the hair -->
+    <path fill="#F3EFE6" d="M32 20.2c8.2.2 12.6 6.4 12.2 13.6-.3 5.4-2.8 10-6.4 12-2 1-4.2 1.3-6 1.3s-4-.3-6-1.3c-3.6-2-6.1-6.6-6.4-12-.4-7.2 4-13.4 12.6-13.6Z"/>
+    <g stroke="#6B645B" stroke-width="0.5" stroke-linecap="round" opacity="0.55">
+      <path d="M21.2 35.2c1.6 2.2 2.1 4.4 1.8 6.6"/>
+      <path d="M22.4 33.6c2 2.6 2.5 5.2 1.9 7.8"/>
+      <path d="M25.2 44.2c2 1.4 4.2 2.1 6.8 2.1"/>
     </g>
-    <!-- white hair combed back, drawn over the forehead -->
-    <path fill="#F3EFE6" d="M15.2 38.5c-2.2-8-1.2-20 7.2-26.2C26.2 9 29.4 7.2 32 7.2s5.8 1.8 9.6 5.1c8.4 6.2 9.4 18.2 7.2 26.2-1.2-2.2-2.6-8.4-2.2-14.2.4-5.2-1.6-9.2-6.2-11.4-2.4-1.2-4.4-1.2-6.4 0-4.6 2.2-6.6 6.2-6.2 11.4.4 5.8-1 12-2.2 14.2-1.4-2.4-2.6-1.6-3.6.1Z"/>
-    <!-- sideburns -->
-    <path fill="#F3EFE6" d="M17.2 32.5c.2 4.8.8 8.4 2.2 10.2-1.6-2.2-2.2-5.6-2.2-10.2Z"/>
-    <path fill="#F3EFE6" d="M46.8 32.5c-.2 4.8-.8 8.4-2.2 10.2 1.6-2.2 2.2-5.6 2.2-10.2Z"/>
-    <!-- hairline and comb -->
-    <path d="M23.4 18.4c2.4-2.2 5.2-3.2 8.6-3.2s6.2 1 8.6 3.2" stroke="#6B645B" stroke-width="0.95" stroke-linecap="round"/>
-    <g stroke="#1E3330" stroke-width="0.75" stroke-linecap="round" opacity="0.5">
-      <path d="M24.2 17.6c-.2-4.2 1.6-8 4.6-10.2"/>
-      <path d="M28.4 16.2c.2-4.4 1.8-8 4.4-10"/>
-      <path d="M32.6 15.6c1-4.2 2.4-7.4 4.6-9.4"/>
-      <path d="M37 16.4c1.6-3.8 2.6-7 3.4-9.2"/>
-      <path d="M21.4 24c-.6-5.2.6-9.6 3.4-12.6"/>
-      <path d="M42.8 24c.6-5.2-.8-9.6-3.6-12.6"/>
+    <!-- full white hair, swept high and back -->
+    <path fill="#F3EFE6" d="M16 36C13 25 16.5 13.5 24 8.6 27.2 6.4 29.5 5.2 32 5.2s4.8 1.2 8 3.4C47.5 13.5 51 25 48 36c-2.4-5-4.8-12-8.2-15.6-2.6-2.7-5-4-7.8-4s-5.2 1.3-7.8 4C20.8 24 18.4 31 16 36Z"/>
+    <path d="M22.6 16.6c2.6-2.6 5.6-3.8 9.4-3.8s6.8 1.2 9.4 3.8" stroke="#6B645B" stroke-width="0.9" stroke-linecap="round"/>
+    <g stroke="#1E3330" stroke-width="0.7" stroke-linecap="round" opacity="0.45">
+      <path d="M20.8 22c-.4-6 1.4-11 5-14.2"/>
+      <path d="M26.2 16.8c.1-5.2 1.8-9.4 4.6-12"/>
+      <path d="M32.4 15.6c1.2-5 2.8-8.8 5.2-11.2"/>
+      <path d="M38.6 17.2c1.8-4.4 3-8 3.8-10.6"/>
+      <path d="M43.4 23c.8-5.6-.4-10.4-3.2-13.6"/>
     </g>
-    <!-- brows -->
-    <path d="M21.6 27.2c2-1.3 4-1.5 6-.4" stroke="#1C1915" stroke-width="1" stroke-linecap="round"/>
-    <path d="M36.4 26.8c2-1.1 4-.9 6 .4" stroke="#1C1915" stroke-width="1" stroke-linecap="round"/>
-    <!-- round wire glasses -->
-    <circle cx="25.2" cy="32.2" r="5.15" stroke="#1C1915" stroke-width="1.85"/>
-    <circle cx="38.8" cy="32.2" r="5.15" stroke="#1C1915" stroke-width="1.85"/>
-    <path d="M30.3 32.5c.8.85 1.8.95 2.7 0" stroke="#1C1915" stroke-width="1.45" stroke-linecap="round"/>
-    <path d="M20.1 31.4 15.4 30" stroke="#1C1915" stroke-width="1.35" stroke-linecap="round"/>
-    <path d="M43.9 31.4 48.6 30" stroke="#1C1915" stroke-width="1.35" stroke-linecap="round"/>
-    <!-- eyes -->
-    <circle cx="25.2" cy="32.55" r="1.2" fill="#1C1915"/>
-    <circle cx="38.8" cy="32.55" r="1.2" fill="#1C1915"/>
-    <circle cx="25.65" cy="32.05" r="0.38" fill="#F3EFE6"/>
-    <circle cx="39.25" cy="32.05" r="0.38" fill="#F3EFE6"/>
-    <!-- nose -->
-    <path d="M32 34.6v4.6c1 .85 2.1.85 2.7-.05" stroke="#6B645B" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round"/>
-    <!-- closed smile -->
-    <path d="M25.4 42.4c2.1 2 4.3 2.9 6.6 2.9s4.5-.9 6.6-2.9" stroke="#1C1915" stroke-width="1.55" stroke-linecap="round"/>
+    <!-- light brows -->
+    <path d="M22.2 28.4c1.8-1.1 3.6-1.2 5.4-.3" stroke="#1C1915" stroke-width="0.95" stroke-linecap="round"/>
+    <path d="M36.4 28.1c1.8-1 3.6-.8 5.4.3" stroke="#1C1915" stroke-width="0.95" stroke-linecap="round"/>
+    <!-- thin round wire rims -->
+    <circle cx="25.4" cy="32.6" r="5.05" stroke="#1C1915" stroke-width="1.15"/>
+    <circle cx="38.6" cy="32.6" r="5.05" stroke="#1C1915" stroke-width="1.15"/>
+    <path d="M30.4 32.9c.7.7 1.6.8 2.4 0" stroke="#1C1915" stroke-width="1.05" stroke-linecap="round"/>
+    <path d="M20.4 31.8 15.2 30.4" stroke="#1C1915" stroke-width="1.05" stroke-linecap="round"/>
+    <path d="M43.6 31.8 48.8 30.4" stroke="#1C1915" stroke-width="1.05" stroke-linecap="round"/>
+    <circle cx="25.4" cy="32.9" r="1.15" fill="#1C1915"/>
+    <circle cx="38.6" cy="32.9" r="1.15" fill="#1C1915"/>
+    <circle cx="25.85" cy="32.45" r="0.36" fill="#F3EFE6"/>
+    <circle cx="39.05" cy="32.45" r="0.36" fill="#F3EFE6"/>
+    <path d="M32 34.8v4.2c.9.8 1.9.75 2.5-.1" stroke="#6B645B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- even, closed smile -->
+    <path d="M25.6 42.6c2 1.9 4.1 2.7 6.4 2.7s4.4-.8 6.4-2.7" stroke="#1C1915" stroke-width="1.45" stroke-linecap="round"/>
   </g>
-  <!-- suit and shirt, overlapping the plate so the shoulders read on paper -->
-  <path fill="#1C1915" d="M6 64V52.2C11.2 45.2 20.2 41.2 32 41.2s20.8 4 26 11V64H6Z"/>
-  <path stroke="#F3EFE6" stroke-width="1.25" stroke-linecap="round" d="M20.6 48.4 29.6 61"/>
-  <path stroke="#F3EFE6" stroke-width="1.25" stroke-linecap="round" d="M43.4 48.4 34.4 61"/>
-  <path fill="#F3EFE6" d="M27.4 45.6 32 58.4 36.6 45.6c-1.5 1.6-3.1 2.3-4.6 2.3s-3.1-.7-4.6-2.3Z"/>
-  <path fill="#6B645B" d="M30.55 48.2 32 59.2 33.45 48.2c-.45.55-.95.8-1.45.8s-1-.25-1.45-.8Z"/>
+  <path fill="#1C1915" d="M6 64V52.4C11.4 45.6 20.4 41.6 32 41.6s20.6 4 26 10.8V64H6Z"/>
+  <path stroke="#F3EFE6" stroke-width="1.25" stroke-linecap="round" d="M20.6 48.8 29.6 61.2"/>
+  <path stroke="#F3EFE6" stroke-width="1.25" stroke-linecap="round" d="M43.4 48.8 34.4 61.2"/>
+  <path fill="#F3EFE6" d="M27.4 46 32 58.6 36.6 46c-1.5 1.5-3.1 2.2-4.6 2.2s-3.1-.7-4.6-2.2Z"/>
+  <path fill="#6B645B" d="M30.55 48.4 32 59.2 33.45 48.4c-.45.5-.95.75-1.45.75s-1-.25-1.45-.75Z"/>
   <g stroke="#F3EFE6" stroke-width="0.45" opacity="0.22">
-    <path d="M10 55.5h10M11 58.2h12M12 61h14M44 55.5h10M41 58.2h12M38 61h14"/>
+    <path d="M10 56h10M11 58.6h12M12 61.2h14M44 56h10M41 58.6h12M38 61.2h14"/>
   </g>
 </svg>
