@@ -5294,5 +5294,77 @@
     "kind": "caption",
     "sourceUrl": "https://www.youtube.com/watch?v=uMzg4ymIwE4",
     "watchUrl": "https://www.youtube.com/watch?v=uMzg4ymIwE4"
+  },
+  {
+    "id": "1986-06-13-munger-harvard-school-commencement",
+    "title": "How to Guarantee a Life of Misery (Harvard School commencement, June 13, 1986)",
+    "year": 1986,
+    "kind": "speech",
+    "sourceUrl": "https://github.com/remidinishanth/awesome-charlie-munger/blob/master/resources/talks/1986-commencement-speech-by-charlie-munger-at-harvard-school-now-harvard-westlake.pdf",
+    "watchUrl": ""
+  },
+  {
+    "id": "1994-munger-usc-worldly-wisdom",
+    "title": "A Lesson on Elementary, Worldly Wisdom (USC Business School, 1994)",
+    "year": 1994,
+    "kind": "speech",
+    "sourceUrl": "https://github.com/remidinishanth/awesome-charlie-munger/blob/master/resources/talks/1994-lecture-by-charlie-munger-at-usc-a-lesson-on-elementary-worldly-wisdom-as-it-relates-to-investment.pdf",
+    "watchUrl": ""
+  },
+  {
+    "id": "1996-07-20-munger-practical-thought",
+    "title": "Practical Thought About Practical Thought (informal talk, July 20, 1996)",
+    "year": 1996,
+    "kind": "speech",
+    "sourceUrl": "https://github.com/remidinishanth/awesome-charlie-munger/blob/master/resources/talks/1996_Practical_thought_about_practical_thought_Mungers-analysis-to-build-a-Trillion-Dollar-Business-from-Scratch.pdf",
+    "watchUrl": ""
+  },
+  {
+    "id": "2000-11-10-munger-philanthropy-round-table",
+    "title": "Talk to the Philanthropy Round Table (November 10, 2000)",
+    "year": 2000,
+    "kind": "speech",
+    "sourceUrl": "https://github.com/remidinishanth/awesome-charlie-munger/blob/master/resources/talks/2000-talk-of-charlie-munger-to-breakfast-meeting-of-the-philanthropy-round-table.pdf",
+    "watchUrl": ""
+  },
+  {
+    "id": "2003-10-03-munger-ucsb-academic-economics",
+    "title": "Academic Economics: Strengths and Faults After Considering Interdisciplinary Needs (UCSB, October 3, 2003)",
+    "year": 2003,
+    "kind": "speech",
+    "sourceUrl": "https://github.com/remidinishanth/awesome-charlie-munger/blob/master/resources/talks/2003-speech-by-charlie-munger-at-ucsb-academic-economics-strengths-and-faults-after-considering-interdisciplinary.pdf",
+    "watchUrl": ""
+  },
+  {
+    "id": "2007-05-13-munger-usc-law-commencement",
+    "title": "USC Gould School of Law Commencement Address (May 13, 2007)",
+    "year": 2007,
+    "kind": "speech",
+    "sourceUrl": "https://github.com/remidinishanth/awesome-charlie-munger/blob/master/resources/talks/2007-USC-Law-School-Commencement-Address-by-Charlie-Munger-Transcript.pdf",
+    "watchUrl": ""
+  },
+  {
+    "id": "2008-munger-caltech-dubridge-lecture",
+    "title": "DuBridge Lecture at Caltech (2008)",
+    "year": 2008,
+    "kind": "speech",
+    "sourceUrl": "https://github.com/remidinishanth/awesome-charlie-munger/blob/master/resources/talks/2008_DuBridge_Lecture.pdf",
+    "watchUrl": ""
+  },
+  {
+    "id": "2017-12-20-munger-michigan-ross",
+    "title": "A Conversation with Charlie Munger at Michigan Ross (December 20, 2017)",
+    "year": 2017,
+    "kind": "interview",
+    "sourceUrl": "https://github.com/remidinishanth/awesome-charlie-munger/blob/master/resources/talks/2017-a-conversation-with-charlie-munger-at-university-of-michigan-ross.pdf",
+    "watchUrl": ""
+  },
+  {
+    "id": "wesco-1986-letter",
+    "title": "Wesco Financial Letter to Shareholders (1986)",
+    "year": 1986,
+    "kind": "letter",
+    "sourceUrl": "https://github.com/pzponge/Yestoday/blob/main/Charles_Munger/Wesco_Letter_to_Shareholders/1986_Letter_to_Wesco_Shareholders.md",
+    "watchUrl": ""
   }
 ]
