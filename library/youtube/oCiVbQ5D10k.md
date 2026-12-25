@@ -1,0 +1,15 @@
+---
+id: yt-oCiVbQ5D10k
+title: "Warren Buffett's trip up the billionaire's list, here's how he did it"
+year: 2023
+kind: caption
+source_url: "https://www.youtube.com/watch?v=oCiVbQ5D10k"
+watch_url: "https://www.youtube.com/watch?v=oCiVbQ5D10k"
+transcript: machine
+---
+
+Machine transcript of the public YouTube video, made with Whisper. A word may be misheard.
+
+# Warren Buffett's trip up the billionaire's list, here's how he did it
+
+Warren Buffett's annual shareholder letter said to be released on Saturday, the letter, and what Buffett is buying, of course, is going to be closely watched by Wall Street, given the billionaires prior investment success, the heck of a lot of it. Our own Josh Schafer is here with a breakdown of how Buffett became a $100 billion man. How do you do it? So when you take a look at Bloomberg's index, it says that Warren Buffett is worth $106 billion today. Nearly all of that is tied to Berkshire Hathaway stock, which Buffett started buying at less than 10 bucks a share in the early 1960s. Now, today, one share of Berkshire Halfaway Class A shares cost about $463,000. But as Buffett's bets have grown bigger, some recent buys really stand out. Up first, Bank of America, Buffett famously piled $5 billion into the stock in 2011. And since then, shares have grown over 400%. Some thought Buffett was late to Apple when he started buying in 2016, but Apple shares have also risen more than 400% since he bought. And more recently Buffett's been an oil man dumping billions into Chevron and Occidental with Chevron shares roughly doubling since Buffett significantly increased his position in weight 2020 guys. Okay, so where does Buffett stack up among the billionaires right now? So he's not number one. We should start there, right? That's Bernard Arnau. He's number one and then we've got Iwan Musket number two. And what I want to show you guys here, but stick a look at Iwan Musnet worth. See how that shark kind of moves up and down. It looks a little chaotic, right? Iwan's still number two, but you can see, it almost looks like Tesla's chart, right? To some extent, these billionaires, it's very tagged to what their stock does, right? And then when you look at Mark Zuckerbergs, he also shot up very quickly with Meta, but then see how much he fell as Meta's stock fell. Then when you look at Warren Buffett, the slow process, right? buy and hold, buy and hold, a little bit more of a steady chart there and significantly more than Zuckerberg. So that's sort of my biggest takeaway when you compare him to some of the other billionaires and maybe the modern tech billionaire. Is Warren Buffett has been able to sustain while some of these other billionaires are really pegged to one stock, one tech stock that has been a bit more volatile in recent years while Buffett has been more consistent. Slow and steady wins the race. Yeah, I do. We thought you that. Guy who finds his own Josh Schaefer breaking down all things, the Oracle of Omaha, Buffy the Stock Market Slider here on the day. Thanks so much, Josh.
