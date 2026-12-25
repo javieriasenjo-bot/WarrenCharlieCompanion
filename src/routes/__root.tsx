@@ -3,7 +3,7 @@ import { AuthProvider } from "@/lib/auth/provider";
 import { PreviewHostBridge } from "@/components/preview-host-bridge";
 import appCss from "../styles.css?url";
 
-const APP_NAME = "Warren Companion";
+const APP_NAME = "Warren and Charlie Companion";
 
 export const Route = createRootRoute({
   head: () => ({
@@ -14,7 +14,7 @@ export const Route = createRootRoute({
       {
         name: "description",
         content:
-          "Warren Buffett’s checked letters, and a way to apply them to a market question or a business without adding anything he did not publish.",
+          "Warren Buffett’s and Charlie Munger’s checked public texts, and a way to apply them to a market question or a business without adding anything they did not publish.",
       },
       { name: "theme-color", content: "#f3efe6" },
     ],

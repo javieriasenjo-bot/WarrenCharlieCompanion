@@ -379,9 +379,12 @@ export function CompanionApp() {
       <header className="sticky top-0 z-10 border-b border-rule bg-paper">
         <div className="mx-auto flex max-w-5xl flex-col gap-4 px-4 py-4 md:flex-row md:items-end md:justify-between">
           <div className="flex items-center gap-3">
-            <img src="/favicon.svg" alt="Warren Buffett" className="size-14 shrink-0 rounded-full" />
+            <div className="flex shrink-0 -space-x-3">
+              <img src="/favicon.svg" alt="Warren Buffett" className="size-14 rounded-full ring-2 ring-paper" />
+              <img src="/charlie.svg" alt="Charlie Munger" className="size-14 rounded-full ring-2 ring-paper" />
+            </div>
             <div>
-              <p className="font-serif text-xl leading-none font-medium">Warren Companion</p>
+              <p className="font-serif text-lg leading-tight font-medium md:text-xl">Warren and Charlie Companion</p>
               <p className="mt-1 max-w-md text-sm text-mute">
                 Letters, essays, meetings, and interviews. A fact is left blank unless the sentence was opened.
               </p>
@@ -655,7 +658,8 @@ export function CompanionApp() {
             <p className="mt-2 max-w-2xl text-sm leading-relaxed text-mute">
               {TALK_CATALOG.length} files are stored: every recorded Berkshire meeting from 1994 through 2026 (
               {countKind("meeting")}), speeches and testimony ({countKind("speech")}), interviews (
-              {countKind("interview")}), Berkshire shareholder letters from 1965 through 2024 ({countKind("letter")}),
+              {countKind("interview")}), Berkshire shareholder letters from 1965 through 2024 and Charlie
+              Munger’s Wesco Financial letters for 1997 through 2009 ({countKind("letter")}),
               partnership letters from 1956 through 1970 ({countKind("partnership")}), special letters and memos (
               {countKind("memo")}), and essays and newspaper pieces ({countKind("essay")}). The meetings, speeches, and interviews are published transcripts. {countKind("caption")}{" "}
               more videos are stored only as the YouTube caption track, which is automatic and can mishear a word. A

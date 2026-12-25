@@ -688,6 +688,14 @@
     "watchUrl": ""
   },
   {
+    "id": "wesco-1997-letter",
+    "title": "Wesco Financial Letter to Shareholders (1997)",
+    "year": 1997,
+    "kind": "letter",
+    "sourceUrl": "https://www.berkshirehathaway.com/wesco/cm1997.pdf",
+    "watchUrl": ""
+  },
+  {
     "id": "1997-berkshire-hathaway-annual-meeting",
     "title": "Berkshire Hathaway Annual Shareholders Meeting Transcript (1997)",
     "year": 1997,
@@ -725,6 +733,14 @@
     "year": 1998,
     "kind": "letter",
     "sourceUrl": "https://www.berkshirehathaway.com/letters/1998.html",
+    "watchUrl": ""
+  },
+  {
+    "id": "wesco-1998-letter",
+    "title": "Wesco Financial Letter to Shareholders (1998)",
+    "year": 1998,
+    "kind": "letter",
+    "sourceUrl": "https://www.berkshirehathaway.com/wesco/cm1998.pdf",
     "watchUrl": ""
   },
   {
@@ -792,6 +808,14 @@
     "watchUrl": ""
   },
   {
+    "id": "wesco-1999-letter",
+    "title": "Wesco Financial Letter to Shareholders (1999)",
+    "year": 1999,
+    "kind": "letter",
+    "sourceUrl": "https://www.berkshirehathaway.com/wesco/cm1999.pdf",
+    "watchUrl": ""
+  },
+  {
     "id": "1999-berkshire-hathaway-annual-meeting",
     "title": "Berkshire Hathaway Annual Shareholders Meeting Transcript (1999)",
     "year": 1999,
@@ -821,6 +845,14 @@
     "year": 2000,
     "kind": "letter",
     "sourceUrl": "https://www.berkshirehathaway.com/letters/2000.html",
+    "watchUrl": ""
+  },
+  {
+    "id": "wesco-2000-letter",
+    "title": "Wesco Financial Letter to Shareholders (2000)",
+    "year": 2000,
+    "kind": "letter",
+    "sourceUrl": "https://www.berkshirehathaway.com/wesco/cm2000.pdf",
     "watchUrl": ""
   },
   {
@@ -864,6 +896,14 @@
     "watchUrl": ""
   },
   {
+    "id": "wesco-2001-letter",
+    "title": "Wesco Financial Letter to Shareholders (2001)",
+    "year": 2001,
+    "kind": "letter",
+    "sourceUrl": "https://www.berkshirehathaway.com/wesco/cm2001.pdf",
+    "watchUrl": ""
+  },
+  {
     "id": "2001-berkshire-hathaway-annual-meeting",
     "title": "Berkshire Hathaway Annual Shareholders Meeting Transcript (2001)",
     "year": 2001,
@@ -901,6 +941,14 @@
     "year": 2002,
     "kind": "letter",
     "sourceUrl": "https://www.berkshirehathaway.com/letters/2002.html",
+    "watchUrl": ""
+  },
+  {
+    "id": "wesco-2002-letter",
+    "title": "Wesco Financial Letter to Shareholders (2002)",
+    "year": 2002,
+    "kind": "letter",
+    "sourceUrl": "https://www.berkshirehathaway.com/wesco/cm2002.pdf",
     "watchUrl": ""
   },
   {
@@ -944,6 +992,14 @@
     "watchUrl": ""
   },
   {
+    "id": "wesco-2003-letter",
+    "title": "Wesco Financial Letter to Shareholders (2003)",
+    "year": 2003,
+    "kind": "letter",
+    "sourceUrl": "https://www.berkshirehathaway.com/wesco/cm2003.pdf",
+    "watchUrl": ""
+  },
+  {
     "id": "2003-berkshire-hathaway-annual-meeting",
     "title": "Berkshire Hathaway Annual Shareholders Meeting Transcript (2003)",
     "year": 2003,
@@ -976,6 +1032,14 @@
     "watchUrl": ""
   },
   {
+    "id": "wesco-2004-letter",
+    "title": "Wesco Financial Letter to Shareholders (2004)",
+    "year": 2004,
+    "kind": "letter",
+    "sourceUrl": "https://www.berkshirehathaway.com/wesco/cm2004.pdf",
+    "watchUrl": ""
+  },
+  {
     "id": "2004-berkshire-hathaway-annual-meeting",
     "title": "Berkshire Hathaway Annual Shareholders Meeting Transcript (2004)",
     "year": 2004,
@@ -1005,6 +1069,14 @@
     "year": 2005,
     "kind": "letter",
     "sourceUrl": "https://www.berkshirehathaway.com/letters/2005ltr.pdf",
+    "watchUrl": ""
+  },
+  {
+    "id": "wesco-2005-letter",
+    "title": "Wesco Financial Letter to Shareholders (2005)",
+    "year": 2005,
+    "kind": "letter",
+    "sourceUrl": "https://www.berkshirehathaway.com/wesco/cm2005.pdf",
     "watchUrl": ""
   },
   {
@@ -1109,6 +1181,14 @@
     "year": 2006,
     "kind": "letter",
     "sourceUrl": "https://www.berkshirehathaway.com/letters/2006ltr.pdf",
+    "watchUrl": ""
+  },
+  {
+    "id": "wesco-2006-letter",
+    "title": "Wesco Financial Letter to Shareholders (2006)",
+    "year": 2006,
+    "kind": "letter",
+    "sourceUrl": "https://www.berkshirehathaway.com/wesco/cm2006.pdf",
     "watchUrl": ""
   },
   {
@@ -1221,6 +1301,14 @@
     "year": 2007,
     "kind": "letter",
     "sourceUrl": "https://www.berkshirehathaway.com/letters/2007ltr.pdf",
+    "watchUrl": ""
+  },
+  {
+    "id": "wesco-2007-letter",
+    "title": "Wesco Financial Letter to Shareholders (2007)",
+    "year": 2007,
+    "kind": "letter",
+    "sourceUrl": "https://www.berkshirehathaway.com/wesco/cm2007.pdf",
     "watchUrl": ""
   },
   {
@@ -1373,6 +1461,14 @@
     "year": 2008,
     "kind": "letter",
     "sourceUrl": "https://www.berkshirehathaway.com/letters/2008ltr.pdf",
+    "watchUrl": ""
+  },
+  {
+    "id": "wesco-2008-letter",
+    "title": "Wesco Financial Letter to Shareholders (2008)",
+    "year": 2008,
+    "kind": "letter",
+    "sourceUrl": "https://www.berkshirehathaway.com/wesco/cm2008.pdf",
     "watchUrl": ""
   },
   {
@@ -1557,6 +1653,14 @@
     "year": 2009,
     "kind": "letter",
     "sourceUrl": "https://www.berkshirehathaway.com/letters/2009ltr.pdf",
+    "watchUrl": ""
+  },
+  {
+    "id": "wesco-2009-letter",
+    "title": "Wesco Financial Letter to Shareholders (2009)",
+    "year": 2009,
+    "kind": "letter",
+    "sourceUrl": "https://www.berkshirehathaway.com/wesco/cm2009.pdf",
     "watchUrl": ""
   },
   {
