@@ -417,6 +417,13 @@ export function CompanionApp() {
             ))}
           </nav>
         </div>
+        <div className="border-t-2 border-warn bg-warn/10">
+          <p className="mx-auto max-w-5xl px-4 py-3 text-sm leading-snug font-medium text-ink">
+            <span className="text-warn">This site owns no copyright.</span> The words and the thinking belong to
+            Warren Buffett and Charlie Munger. Where a publisher or an estate holds the legal right, that right stays
+            with them. Nothing here is a claim of ownership.
+          </p>
+        </div>
       </header>
 
       <main className="mx-auto max-w-5xl px-4 py-6 pb-16">

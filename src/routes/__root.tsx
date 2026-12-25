@@ -14,7 +14,7 @@ export const Route = createRootRoute({
       {
         name: "description",
         content:
-          "Warren Buffett’s and Charlie Munger’s checked public texts, and a way to apply them to a market question or a business without adding anything they did not publish.",
+          "A reading shelf of Warren Buffett’s and Charlie Munger’s own words. This site owns no copyright. The words and the thinking belong to them.",
       },
       { name: "theme-color", content: "#f3efe6" },
     ],
