@@ -1,0 +1,15 @@
+---
+id: yt-4_FhJJ0Lq_Q
+title: "Warren Buffett: I just like the feeling of being trusted"
+year: 2024
+kind: caption
+source_url: "https://www.youtube.com/watch?v=4_FhJJ0Lq_Q"
+watch_url: "https://www.youtube.com/watch?v=4_FhJJ0Lq_Q"
+transcript: machine
+---
+
+Machine transcript of the public YouTube video, made with Whisper. A word may be misheard.
+
+# Warren Buffett: I just like the feeling of being trusted
+
+It is clear that you achieved great success in life. Earlier you talked about every investment having opportunity cost from what I've learned in life that does not only apply it to investing your money but also to investing your time. Right. In every hour you spend, in your office is an hour you cannot spend with your spouse or children. With the life experience you have now, if you had the possibility to start all over again, which you said your priorities are any different. If yes, how and why and what's the best way to invite you to dinner? Well, that definitely won't be one of my priorities if I forgot But don't take it personally because when you know, you can figure out at the maximum of all our period I've got and I don't think I can figure out all kinds of things that should have been done differently. But so what, I mean, I'm not perfect. I don't believe in lots of self-criticism or being unrealistic about either what you are or what you've accomplished or what you'd like to do. You do a lot of things and who knows whether some of the different trade-offs. You just can't, you don't know what the past is, but I feel I don't think there's any room in beating up yourself over what's happened in the past. You know what's happened? And you get to live the rest of the life. And you know how long it's going to be. And trying to do the things that are important to you. And if I was a doctor or if I was a, you know, all kinds of different professions, I might do different things. But I really enjoy managing money for people who trust me. I don't have any reason to do it for financial reasons. You know, I'm not wearing a hedge fund or getting it over right on anything, but I just like the feeling of being trusted. Charlie Field felt the same way. You know, that's a good way to feel in life. And it continues to be a good feeling. So I'm not really looking to change much. And if I'm very lucky, I get to play it off for six or seven years, I can end tomorrow. But that's true of everybody, but although the equation isn't exactly the same. But I don't believe in beating yourself up to go over anything that had done in the past. And I don't believe in what I believe in trying to find what you're good at, what you enjoy. And then I think the one thing that you can aspire to be and because this can be done by anybody and it's amazing, doesn't have anything to do with money, but you can be kind. You know, that's, you can be kind if you're, and then the world's better off. Yeah. I'm not sure the world will be better off if I'm richer. But there's no question that, I mean, that you know kind people. And in the end, aspire to be more. I'm sure many of you are yourself, but just aspire to be more so.
