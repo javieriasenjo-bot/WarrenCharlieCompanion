@@ -1,0 +1,15 @@
+---
+id: yt-OitUxz6txUI
+title: "Amazon, Berkshire Hathaway, And J.P. Morgan To Partner On Health Care | CNBC"
+year: 2018
+kind: caption
+source_url: "https://www.youtube.com/watch?v=OitUxz6txUI"
+watch_url: "https://www.youtube.com/watch?v=OitUxz6txUI"
+transcript: machine
+---
+
+Machine transcript of the public YouTube video, made with Whisper. A word may be misheard.
+
+# Amazon, Berkshire Hathaway, And J.P. Morgan To Partner On Health Care | CNBC
+
+Just some breaking news that's out right now. News that's coming from Amazon, Berkshire Hathaway, and JPMorgan Chase. These three companies are saying that they're planning on partnering up when it comes to their US health care employee, or US employee health care. Again, three companies, three major players involved in those Jeff Bezos, Warren Buffett and Jamie Dimon. They're going to be teaming up, and they say their goal is to try and improve US employee satisfaction while reducing overall cost. that's no small feat to be trying to do, but again, these are three gentlemen who have done some pretty extraordinary things on their own. So the three of them teaming up to do this. JP Morgan says that CEO Jamie Dimons is going to be staying in his role for about five years. We'll talk about more about that in a minute. But again, in the meantime, this news just coming out that these three companies, Berkshire Hathaway, Amazon, and JP Morgan Chase are going to be taking their employees and they have a huge number of employees between the three of them. I think Amazon has 600,000 employees. Berkshire Hathaway has about 360 or 70,000. 262. So that's a combined. You're talking about something. Over 1.2 million. But we're talking about, say, much more than this, the initial focus of the new company will be it's a new company. Right. So we're talking about a new company being developed and a lot of people would speculate about Amazon's role in healthcare will be on technology solutions that will provide US employees and their families with simplified high quality and transparent healthcare reason because I'm not sure they're just suggesting that this is relating to I don't know I've got insurance expertise. These companies I think this may be a capital man from JP Morgan and you've got the technology expertise to make this simple as you say I mean this is potential. They say right now the effort announced today is in the early planning stages with the initial formation of the company jointly spearheaded by Todd Codd Combs is of course from Berkshire Hathaway he's one of the two guys that Buffett and Munger brought in to run Berkshire Hathaway's money. Also someone Marvill Sullivan-Bertschold, who's a managing director at JP Morgan Chase and Beth Colletti, who's a senior vice president at Amazon. So they're bringing together corporate leaders from each of the powerhouse. Look at the phone. Hey there, thanks for checking out CNBC on YouTube. Be sure to subscribe to say up to date on all of the day's biggest stories. You can also click on any of the videos around me to watch the latest from CNBC. Thanks for watching.

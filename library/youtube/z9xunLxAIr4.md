@@ -1,0 +1,15 @@
+---
+id: yt-z9xunLxAIr4
+title: "Warren Buffett's stake in Apple hits more than $78.5 billion doubling his investment"
+year: 2020
+kind: caption
+source_url: "https://www.youtube.com/watch?v=z9xunLxAIr4"
+watch_url: "https://www.youtube.com/watch?v=z9xunLxAIr4"
+transcript: machine
+---
+
+Machine transcript of the public YouTube video, made with Whisper. A word may be misheard.
+
+# Warren Buffett's stake in Apple hits more than $78.5 billion doubling his investment
+
+Warren Buffett's bet on Apple has paid off. Berkshire Hathway's stake in the Tech Giant more than double to $78.5 billion dollars that since 2016. And investors now anxiously await Warren Buffett's shareholder letter which is due tomorrow. Yeah, who finances editor and chief Andy Surwer knows Mr. Buffett well and he joins us now to tell us what we can expect or at least what people are wondering will be in that letter tomorrow. Andy? Guys, yeah, I mean this is one of the big things that people be looking for in the letter which is his stake in Apple. And it has been an elephant, which is a good thing, in the way the Wall Street Journal described it, meaning it's been a big bet that's paid off handsomely $78 billion worth, bought it for about $35 billion. So doubled it up, more than doubled it up, and it accounts for some 14% of Berkshire's market cap. Buffett is now the second largest shareholder in Apple after Vanguard. And I talked to him about Apple and owning the stock and sort of holding it through the ups and downs, not long ago, here's what he had to say about that. Well, it's a long term investment. And if you own the best auto dealership in town, the best brand, and they had something good running it, you wouldn't drop by every day and say, you know, how many people have come in today? Or, you know, I think intertrace, you're going up a little, maybe it's slow down our sales, right? Now, you'll buy it knowing there's 365 days a year and you're going to own it for 20 years, so that's 7,300 days. And you know, the things are going to be different from day to day and year to year. You shouldn't buy it at the day to day stuff that's important. Above it made these purchases actually through as money managers, Todd Cums and Ted Wessler. And there was a little ripple recently when it was revealed that they had sold some of the stock. But it's a billion dollars, that is 78 billion. And it's unclear why they were peeling off a little bit maybe for tax reasons or balancing things out. But that's a big thing that people are going to be looking for tomorrow, Saturday, when the letter comes out. What's happening with that stake in Apple? Big deal. Hey investors, Zach Guzman here. Are you interested in learning more about the markets and getting the latest financial news? Well, then click right here to subscribe to our Yahoo Finance YouTube channel. Get the latest stuff to the minute market analysis. Big interviews in the world of finance and information on how to manage your money every day wherever you are.
