@@ -1,0 +1,15 @@
+---
+id: yt-lHlepG2T6V8
+title: "Warren Buffett: Find the job that you would like to have if you did not need a job"
+year: 2024
+kind: caption
+source_url: "https://www.youtube.com/watch?v=lHlepG2T6V8"
+watch_url: "https://www.youtube.com/watch?v=lHlepG2T6V8"
+transcript: machine
+---
+
+Machine transcript of the public YouTube video, made with Whisper. A word may be misheard.
+
+# Warren Buffett: Find the job that you would like to have if you did not need a job
+
+What advice would you like to share today that you believe everyone needs to hear? Well, too bad you didn't. He added that, but the rest of us would like to hear. Now, I would say that if I had one piece of advice, I wouldn't try to... Well, and you're lucky to get live in this country because it's just to start with because you've got opportunities here that wouldn't exist in much of the world. But I would like the sort of use Charlie's advice of thinking how you like your obituary to read and then start selecting the educational paths, the social paths, whatever name that's your particular situation in terms of associating. And perhaps certainly in my day it would have been marrying the person that would best help you do that, well, Charlie would say, you were offering some similar benefit to the partner. And the opportunity in this country is basically limitless. When you think of going back, not that many centuries, if you were going to be a shepherd or something like that, you know, 100 years. Now, you're, you know, your grandson was a grand, daughter was gonna be a shepherd. I mean, nothing really happened. And what was happening the last 200 years, with the combination of the industrial revolution, and whether it's science or education or health, or you know, the name, but we are so lucky to be born. When we were the people in this room and many of us were lucky enough to be born in the United States as well, that you are entering the best world that's ever existed. And you want to find the people to share with and the activities to participate in that fit you. and the forget-plucky. Like Charlie and I, you find things that interest you young, but if you don't find them right away, you keep looking. And I always tell students to take the job, that you'd, I mean, find the job that you would like to have if you didn't need a job. And sometimes you can find that very early And sometimes you go to various experiences, but don't forget what you're trying. You actually are trying to do. And there's no place to do it like this country and find a person that you like to share your life with in many cases. And then sometimes you get lucky into that early. And sometimes you make mistakes. And I would try to run out of time. in a very, very general way, I would try to figure out how you want to look back on your life and think about yourself and start today. They call on the path that leads to that goal and expects some difficulties along the way. But if you're thinking that way, you're more likely to get there.
