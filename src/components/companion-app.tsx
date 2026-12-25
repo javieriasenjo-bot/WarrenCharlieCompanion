@@ -147,7 +147,7 @@ export function CompanionApp() {
                 {paragraph}
               </p>
             ))}
-            <p className="mt-4 text-sm text-mute">Their record, not a recommendation to buy or sell.</p>
+            <p className="mt-4 text-sm text-mute">Their record, not advice.</p>
           </article>
         ) : null}
 
