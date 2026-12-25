@@ -1,0 +1,15 @@
+---
+id: yt-ynqIOegoB7A
+title: "Warren Buffett: U.S. budget deficit is 'unsustainable'"
+year: 2025
+kind: caption
+source_url: "https://www.youtube.com/watch?v=ynqIOegoB7A"
+watch_url: "https://www.youtube.com/watch?v=ynqIOegoB7A"
+transcript: machine
+---
+
+Machine transcript of the public YouTube video, made with Whisper. A word may be misheard.
+
+# Warren Buffett: U.S. budget deficit is 'unsustainable'
+
+Becky, you're next. This question comes from Scott Williams in Portland, Oregon. He said, do you think the net benefit of Doge will be positive or negative for the long-term health of the United States? Well, why don't you give me a hard one? I think that bureaucracy is something that is amazingly prevalent in contagious even in our capital system and that big corporations, overwhelmingly most of them look like they could be run better. I'm sure Berkshire does in many respects. government is the ultimate. So it really doesn't have any checks on it. And that's why it scares you to some extent about what the future of the currency will be because they can print currency. And if you have people that get elected by promising people things, and That doesn't mean that they aren't sincere about all kinds of items, but no politician that says to anybody that, at least if they have money, that you know, I really think you have bad breath and if you don't mind, which is step over the way for me. It just doesn't happen. They, and so I think the problem of how you control revenue and expenses in government is that one that has never fully solved. And it really dramatically certain, many civilizations, and I don't think we're immune from it and we've come close to it. But if you tell me how in democracy, you go in and really change things, we're operating at a fiscal deficit now that is unsustainable. over a very long period of time. We don't know whether that means two years or 20 years. Because there's never been a country like the United States. But you know that if something can't go on forever, it will end the quote in Herbert's night of famous economist. And we are doing something that is unsustainable. And it has the aspect to it that it gets uncontrollable to a certain point. I mean, essentially, it just give up on it. And Paul Volker, you know, kept that from happening in the United States. But we came close. We've come close multiple times. And we still had very substantial inflation in the United States, but it's never been run away yet. And that's not something you want to try and experiment with because it feeds on itself. So I wouldn't want the job of trying to correct what's going on in revenue and expenditures United States with roughly a 7% gap when probably a 3% gap is sustainable. And then the further away you get from that, the more you get to where the uncontrollable begins. And I think that it's a job I don't want, but it's a job I think should be done. And Congress does not seem good at doing it. Well, it sounds like just a quick wall of my hair. Ha-ha-ha.
