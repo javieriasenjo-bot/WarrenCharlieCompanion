@@ -1,6 +1,6 @@
-Whisper transcripts stored: 40
+Whisper transcripts stored: 50
 Failed or empty: 8
-Audio heard: 37.0 minutes
-Wall time: 7.5 minutes
-Speed: 4.93x realtime
+Audio heard: 47.4 minutes
+Wall time: 9.3 minutes
+Speed: 5.07x realtime
 These are machine transcripts of public videos. A word may be misheard.
