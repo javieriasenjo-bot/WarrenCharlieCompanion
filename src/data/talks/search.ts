@@ -58,7 +58,7 @@ function shelf(): Shelf {
 }
 
 function windowAt(text: string, start: number): string {
-  const len = 520;
+  const len = 900;
   let a = Math.max(0, start);
   let b = Math.min(text.length, a + len);
   if (a > 0) {
@@ -86,21 +86,22 @@ function excerptAround(text: string, words: string[], rarest: string): { excerpt
   let from = 0;
   let bestAt = 0;
   let best = 0;
-  for (let n = 0; n < 8; n++) {
+  for (let n = 0; n < 40; n++) {
     const at = hay.indexOf(anchor, from);
     if (at < 0) break;
     if (!boundary(hay, at - 1) || !boundary(hay, at + anchor.length)) {
       from = at + 1;
       continue;
     }
-    const slice = hay.slice(Math.max(0, at - 220), Math.min(hay.length, at + 420));
+    const slice = hay.slice(Math.max(0, at - 200), Math.min(hay.length, at + 780));
     let score = 0;
     for (const word of words) {
       if (slice.includes(word)) score += 1;
     }
+    if (slice.includes("charlie")) score += 0.6;
     if (score > best) {
       best = score;
-      bestAt = Math.max(0, at - 100);
+      bestAt = Math.max(0, at - 80);
     }
     from = at + anchor.length;
   }

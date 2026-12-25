@@ -57,6 +57,7 @@ async function askModel(question: string, hits: TalkHit[], apiKey: string): Prom
             "Do not say they never discussed the subject when the passages are about it in other words.",
             "Only say you could not find it when none of the passages bear on the question at all.",
             "If they discussed the kind of decision but not this particular company, say they did not take up that company by name, then go straight to what they did say.",
+            "If Charlie speaks in a passage, say what he said as well as what Warren said. Do not claim he was silent when his words are in a passage.",
             "Do not talk about passages, files, or sources. The reader can see those underneath.",
             "Warren Buffett died on December 1, 2026. Do not write as if he can still be asked.",
             "This is not investment advice. Do not announce that with a label. Just don't advise.",
