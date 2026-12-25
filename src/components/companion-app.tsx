@@ -386,7 +386,7 @@ export function CompanionApp() {
             <div>
               <p className="font-serif text-lg leading-tight font-medium md:text-xl">Warren and Charlie Companion</p>
               <p className="mt-1 max-w-md text-sm text-mute">
-                Letters, essays, meetings, and interviews. A fact is left blank unless the sentence was opened.
+                An AI way to seek the wisdom of two of the greatest investors.
               </p>
             </div>
           </div>
@@ -430,11 +430,13 @@ export function CompanionApp() {
         {view === "ask" ? (
           <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
             <section>
-              <h1 className="font-serif text-2xl font-medium">What the record says about a market</h1>
-              <p className="mt-2 max-w-xl text-sm leading-relaxed text-mute">
-                Checked passages come from Berkshire’s site. A search also opens an exact window from the stored letters,
-                essays, meetings, and interviews. A fact about today’s market is shown only when the same sentence was found
-                on a page this companion opened.
+              <h1 className="font-serif text-2xl font-medium md:text-3xl">
+                Seek the wisdom of Warren Buffett and Charlie Munger
+              </h1>
+              <p className="mt-3 max-w-xl text-base leading-relaxed text-ink">
+                An AI companion for two of the greatest investors in the history of the world. Ask a question. It
+                searches the letters, meetings, and talks they actually gave, and it leaves a fact blank unless that
+                sentence was opened.
               </p>
               <form className="mt-5 space-y-3" onSubmit={onAsk}>
                 <label className="block text-sm font-medium" htmlFor="question">

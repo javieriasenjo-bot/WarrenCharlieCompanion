@@ -14,7 +14,7 @@ export const Route = createRootRoute({
       {
         name: "description",
         content:
-          "A reading shelf of Warren Buffett’s and Charlie Munger’s own words. This site owns no copyright. The words and the thinking belong to them.",
+          "An AI companion for seeking the wisdom of Warren Buffett and Charlie Munger, two of the greatest investors in the history of the world. This site owns no copyright. The words belong to them.",
       },
       { name: "theme-color", content: "#f3efe6" },
     ],
