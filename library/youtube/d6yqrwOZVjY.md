@@ -1,0 +1,15 @@
+---
+id: yt-d6yqrwOZVjY
+title: "Warren Buffett: 'I don't own any cryptocurrency and I never will'"
+year: 2020
+kind: caption
+source_url: "https://www.youtube.com/watch?v=d6yqrwOZVjY"
+watch_url: "https://www.youtube.com/watch?v=d6yqrwOZVjY"
+transcript: machine
+---
+
+Machine transcript of the public YouTube video, made with Whisper. A word may be misheard.
+
+# Warren Buffett: 'I don't own any cryptocurrency and I never will'
+
+Lucas writes in, he said, did Justin Sun change your mind on cryptocurrency? For anybody who doesn't know Justin Sun, bought the dinner or the lunch that you just had from the last Glide Foundation fundraiser, he is actively involved in Bitcoin. After that meeting, his PR people put out some notes saying that, you know, you kind of listened to cryptocurrency and maybe you're a little more in tune with the idea of Bitcoin now. Well, I would say this when Justin and four friends came, they behaved perfectly and we had a good 3.5 hour dinner and the whole thing was a very friendly exchange of ideas. But cryptocurrencies basically have no value and they don't produce anything. So you can look at your little ledger item for the next 20 years and it says you've got ex of this cryptocurrency or that. It doesn't reproduce, it doesn't deliver, it can't mail you a check, it can't do anything. And what you hope is that somebody else comes along and pays you more money for it later on, but then that person's got the problem. But in terms of value, zero. So it sounds like he did not change your position? Oh, but I didn't change as either. I had a very pleasant dinner and those people were, they behaved more than well. And they gave four points, or Justin gave four point six million to glide, and that will buy a lot of meals and provide a lot of beds for people in San Francisco. So I thank him. He gave you some Bitcoin. What's it feel like to be a Bitcoin? I don't have any Bitcoin. You don't? No. No. You don't own Bitcoin? No, I do not own any cryptocurrency. I never will. And, you know, in the end, I may start a war on currency. You know, maybe I can create one, and I'll say there's only going to be 21 million of them and you can have a little ledger sheet from me and everything that says you have it. And you can have it after I die, but you can't do anything with it except sell it to somebody else. And the interesting thing of course is that Bitcoin's been out there a long time and people talked about how it would be used in various kinds of exchange. But none of our companies are doing business in Bitcoin or anything. That coin has been used, I think, to move around a fair amount of money illegally. So the people that- Maybe in countries where you ever go. Yeah, so the logical move from the introduction of Bitcoin is to go short suitcases. Because the money that was taken in two cases from one country to another, suitcases are probably fall off into man. I mean, so you can look at that as the economic contribution of Bitcoin to the society as a.
