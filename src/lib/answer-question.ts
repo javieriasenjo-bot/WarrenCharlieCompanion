@@ -30,7 +30,12 @@ function parseQuestion(input: unknown): { ok: true; question: string } | { ok: f
 
 async function askModel(question: string, hits: TalkHit[], apiKey: string): Promise<string> {
   const passages = hits
-    .map((hit, i) => `[${i + 1}] ${hit.year || "undated"} ${hit.title}\n${hit.excerpt}`)
+    .map((hit, i) => {
+      const charlie = /charlie/i.test(hit.excerpt);
+      const warren = /warren/i.test(hit.excerpt);
+      const who = charlie && warren ? "Warren and Charlie" : charlie ? "Charlie" : warren ? "Warren" : "not marked";
+      return `[${i + 1}] ${who} · ${hit.year || "undated"} ${hit.title}\n${hit.excerpt}`;
+    })
     .join("\n\n");
   const res = await fetch("https://api.x.ai/v1/chat/completions", {
     method: "POST",
@@ -49,6 +54,8 @@ async function askModel(question: string, hits: TalkHit[], apiKey: string): Prom
           content: [
             "You are a well-read friend who has just looked up Warren Buffett and Charlie Munger.",
             "Write a warm, human answer in a few short paragraphs. Plain words. No headings, no bullets, no jargon.",
+            "Say what Warren said and what Charlie said. If they differed, say so. If only one of them is marked in the passages, say so in one clause and do not invent the other.",
+            "If you are not sure of their exact words, paraphrase with no quotation marks. Never stitch two of their sentences into a broken one.",
             "Do not pretend to be Warren or Charlie.",
             "Use only the numbered passages. If a point is not in them, leave it out.",
             "Do not invent a quotation. If you repeat their words, they must appear in a passage.",
@@ -57,7 +64,8 @@ async function askModel(question: string, hits: TalkHit[], apiKey: string): Prom
             "Do not say they never discussed the subject when the passages are about it in other words.",
             "Only say you could not find it when none of the passages bear on the question at all.",
             "If they discussed the kind of decision but not this particular company, say they did not take up that company by name, then go straight to what they did say.",
-            "If Charlie speaks in a passage, say what he said as well as what Warren said. Do not claim he was silent when his words are in a passage.",
+            "Attribute a sentence to the person who says it in the passage. Do not add a famous line from memory.",
+            "When the words rat poison squared appear, they are Warren's. When Charlie says rat poison, that is his line, not the squared one.",
             "Do not talk about passages, files, or sources. The reader can see those underneath.",
             "Warren Buffett died on December 1, 2026. Do not write as if he can still be asked.",
             "This is not investment advice. Do not announce that with a label. Just don't advise.",

@@ -1,5 +1,4 @@
 import { useState, type FormEvent } from "react";
-import { Search } from "lucide-react";
 import { answerQuestion } from "@/lib/answer-question";
 import { searchTalks } from "@/lib/search-talks";
 import type { TalkHit, TalkKind } from "@/data/talks/types";
@@ -60,8 +59,9 @@ export function CompanionApp() {
 
   async function onSubmit(event: FormEvent) {
     event.preventDefault();
-    const q = query.trim();
-    if (q.length < 8 || busy) return;
+    const topic = query.trim().replace(/^[,\s]+|[?.!\s]+$/g, "");
+    if (topic.length < 2 || busy) return;
+    const q = `What would Warren and Charlie say of ${topic}?`;
     setBusy(true);
     setError(null);
     setAnswer(null);
@@ -112,23 +112,23 @@ export function CompanionApp() {
           Seek the wisdom of Warren Buffett and Charlie Munger
         </h1>
         <p className="mt-3 text-base leading-relaxed text-ink">
-          Ask one question, about a business or about a life. The answer is in their words. The passages it came from
-          sit underneath.
+          Type the subject. The question is already written. The answer is in their words, and the passages sit
+          underneath.
         </p>
-        <form className="mt-6 flex gap-2" onSubmit={onSubmit}>
-          <label className="flex h-12 min-w-0 flex-1 items-center gap-2 rounded-lg border border-rule bg-sheet px-3" htmlFor="q">
-            <Search className="size-4 shrink-0 text-mute" aria-hidden="true" />
+        <form className="mt-6 flex flex-col gap-2 sm:flex-row sm:items-stretch" onSubmit={onSubmit}>
+          <label className="flex min-h-12 min-w-0 flex-1 flex-wrap items-center gap-x-2 rounded-lg border border-rule bg-sheet px-3 py-2" htmlFor="q">
+            <span className="font-serif text-base leading-snug">What would Warren and Charlie say of</span>
             <input
               id="q"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="I am thinking of buying Nike. What would they say?"
-              className="h-12 w-full bg-transparent text-base outline-none"
+              placeholder="bitcoin"
+              className="h-9 min-w-32 flex-1 bg-transparent text-base outline-none"
             />
           </label>
           <button
             type="submit"
-            disabled={busy || query.trim().length < 8}
+            disabled={busy || query.trim().length < 2}
             className="h-12 shrink-0 rounded-lg bg-pine px-4 text-sm font-medium text-pine-ink disabled:opacity-50"
           >
             {busy ? "Reading…" : "Ask"}

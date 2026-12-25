@@ -114,14 +114,27 @@ export function searchCorpus(query: string, limit = 8): TalkHit[] {
   if (words.length === 0) return [];
   const scores = new Map<number, number>();
   const nDocs = docs.length;
-  const lists = words
-    .map((word) => ({ word, list: postings.get(word) ?? [] }))
+  const expanded = words
+    .map((word) => {
+      const forms = [word];
+      if (word.length > 4 && word.endsWith("s") && postings.has(word.slice(0, -1))) forms.push(word.slice(0, -1));
+      if (!word.endsWith("s") && postings.has(`${word}s`)) forms.push(`${word}s`);
+      const ids = new Set<number>();
+      for (const form of forms) for (const id of postings.get(form) ?? []) ids.add(id);
+      const list = [...ids];
+      const anchor = [...forms].sort(
+        (a, b) => (postings.get(a)?.length ?? 1e9) - (postings.get(b)?.length ?? 1e9),
+      )[0];
+      return { word: anchor ?? word, forms, list };
+    })
     .filter((row) => row.list.length > 0);
-  const rare = lists.filter((row) => row.list.length <= 400);
-  const use = rare.length > 0 ? rare : lists;
+  const rare = expanded.filter((row) => row.list.length <= 400);
+  const use = rare.length > 0 ? rare : expanded;
   let rarest = use[0]?.word ?? words[0];
   let rarestN = use[0]?.list.length ?? nDocs;
+  const needles = new Set<string>();
   for (const row of use) {
+    for (const form of row.forms) needles.add(form);
     if (row.list.length < rarestN) {
       rarest = row.word;
       rarestN = row.list.length;
@@ -129,6 +142,7 @@ export function searchCorpus(query: string, limit = 8): TalkHit[] {
     const weight = Math.log((nDocs + 1) / row.list.length) + 1;
     for (const id of row.list) scores.set(id, (scores.get(id) ?? 0) + weight);
   }
+  const windowWords = [...needles];
   const ranked = [...scores.entries()]
     .map(([id, score]) => {
       const doc = docs[id];
@@ -143,7 +157,7 @@ export function searchCorpus(query: string, limit = 8): TalkHit[] {
   for (const [id] of ranked) {
     const doc = docs[id];
     if (!doc) continue;
-    const picked = excerptAround(doc.text, words, rarest);
+    const picked = excerptAround(doc.text, windowWords, rarest);
     let excerpt = picked.excerpt;
     if (excerpt.toLowerCase().startsWith(doc.title.toLowerCase())) {
       excerpt = excerpt.slice(doc.title.length).trim();
@@ -200,4 +214,67 @@ export function searchQuestion(question: string, limit = 8): TalkHit[] {
     }
   }
   return merged;
+}
+
+export function searchNear(topic: string, marker: string, limit = 2): TalkHit[] {
+  const { docs, postings } = shelf();
+  const word = topic.toLowerCase();
+  const forms = [word];
+  if (word.length > 4 && word.endsWith("s") && postings.has(word.slice(0, -1))) forms.push(word.slice(0, -1));
+  if (!word.endsWith("s") && postings.has(`${word}s`)) forms.push(`${word}s`);
+  const ids = new Set<number>();
+  for (const form of forms) for (const id of postings.get(form) ?? []) ids.add(id);
+  const found: TalkHit[] = [];
+  for (const id of ids) {
+    const doc = docs[id];
+    if (!doc) continue;
+    const picked = excerptAround(doc.text, [...forms, marker], forms[forms.length - 1] ?? word);
+    const excerpt = picked.excerpt;
+    const hay = excerpt.toLowerCase();
+    if (!hay.includes(marker) || !forms.some((form) => hay.includes(form))) continue;
+    found.push({
+      id: doc.id,
+      title: doc.title,
+      year: doc.year,
+      kind: doc.kind,
+      sourceUrl: doc.sourceUrl,
+      watchUrl: doc.watchUrl,
+      excerpt,
+    });
+  }
+  found.sort((a, b) => Number(a.kind === "caption") - Number(b.kind === "caption") || b.year - a.year);
+  const plain = found.filter((hit) => hit.kind !== "caption");
+  return (plain.length > 0 ? plain : found).slice(0, limit);
+}
+
+export function searchMany(queries: string[], limit = 6): TalkHit[] {
+  const lists = queries
+    .map((query) => query.trim())
+    .filter((query) => query.length >= 3)
+    .slice(0, 6)
+    .map((query, index) => (index === 0 ? searchQuestion(query, limit) : searchCorpus(query, 3)));
+  const merged: TalkHit[] = [];
+  const seen = new Set<string>();
+  const longest = Math.max(...lists.map((list) => list.length), 0);
+  for (let i = 0; i < longest; i++) {
+    for (const list of lists) {
+      const hit = list[i];
+      if (!hit || seen.has(hit.id)) continue;
+      seen.add(hit.id);
+      merged.push(hit);
+      if (merged.length === limit) break;
+    }
+    if (merged.length === limit) break;
+  }
+  const kept = merged.some((hit) => hit.kind !== "caption")
+    ? merged.filter((hit) => hit.kind !== "caption")
+    : merged;
+  const topic = wordsOf(queries[0] ?? "")[0];
+  if (topic && !kept.some((hit) => /charlie/i.test(hit.excerpt))) {
+    for (const hit of searchNear(topic, "charlie", 2)) {
+      if (kept.some((row) => row.id === hit.id)) continue;
+      kept.unshift(hit);
+    }
+  }
+  return kept.slice(0, limit);
 }
