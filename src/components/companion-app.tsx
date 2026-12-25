@@ -421,7 +421,11 @@ export function CompanionApp() {
           <p className="mx-auto max-w-5xl px-4 py-3 text-sm leading-snug font-medium text-ink">
             <span className="text-warn">This site owns no copyright.</span> The words and the thinking belong to
             Warren Buffett and Charlie Munger. Where a publisher or an estate holds the legal right, that right stays
-            with them. Nothing here is a claim of ownership.
+            with them. Nothing here is a claim of ownership. Write to{" "}
+            <a className="underline" href="mailto:info@warrenandcharlie.ai">
+              info@warrenandcharlie.ai
+            </a>
+            .
           </p>
         </div>
       </header>
