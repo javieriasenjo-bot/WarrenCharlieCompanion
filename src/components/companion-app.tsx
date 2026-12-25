@@ -375,7 +375,7 @@ export function CompanionApp() {
   }, [shelfQuery, talkKind]);
 
   return (
-    <div className="min-h-screen bg-paper text-ink">
+    <div className="flex min-h-screen flex-col bg-paper text-ink">
       <header className="sticky top-0 z-10 border-b border-rule bg-paper">
         <div className="mx-auto flex max-w-5xl flex-col gap-4 px-4 py-4 md:flex-row md:items-end md:justify-between">
           <div className="flex items-center gap-3">
@@ -417,20 +417,9 @@ export function CompanionApp() {
             ))}
           </nav>
         </div>
-        <div className="border-t-2 border-warn bg-warn/10">
-          <p className="mx-auto max-w-5xl px-4 py-3 text-sm leading-snug font-medium text-ink">
-            <span className="text-warn">This site owns no copyright.</span> The words and the thinking belong to
-            Warren Buffett and Charlie Munger. Where a publisher or an estate holds the legal right, that right stays
-            with them. Nothing here is a claim of ownership. Write to{" "}
-            <a className="underline" href="mailto:info@warrenandcharlie.ai">
-              info@warrenandcharlie.ai
-            </a>
-            .
-          </p>
-        </div>
       </header>
 
-      <main className="mx-auto max-w-5xl px-4 py-6 pb-16">
+      <main className="mx-auto w-full max-w-5xl flex-1 px-4 py-6">
         {view === "ask" ? (
           <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
             <section>
@@ -830,6 +819,17 @@ export function CompanionApp() {
           </section>
         ) : null}
       </main>
+      <footer className="mt-8 border-t-2 border-warn bg-warn/10">
+        <p className="mx-auto max-w-5xl px-4 py-4 text-sm leading-snug font-medium text-ink">
+          <span className="text-warn">This site owns no copyright.</span> The words and the thinking belong to Warren
+          Buffett and Charlie Munger. Where a publisher or an estate holds the legal right, that right stays with
+          them. Nothing here is a claim of ownership. Write to{" "}
+          <a className="underline" href="mailto:info@warrenandcharlie.ai">
+            info@warrenandcharlie.ai
+          </a>
+          .
+        </p>
+      </footer>
     </div>
   );
 }
